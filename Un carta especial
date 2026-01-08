@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti 💌</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pantalla {
+    display: none;
+    text-align: center;
+    padding: 20px;
+}
+
+.pantalla.activa {
+    display: block;
+}
+
+img {
+    max-width: 90%;
+    max-height: 70vh;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.boton {
+    margin-top: 20px;
+    padding: 14px 28px;
+    font-size: 17px;
+    border: none;
+    border-radius: 30px;
+    background: #ff5e78;
+    color: white;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background: #ff3e5f;
+}
+
+.texto {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #5a1a2e;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PANTALLA 1 -->
+<div class="pantalla activa" id="inicio">
+    <img src="carta-cerrada.png" alt="Carta cerrada">
+    <div class="texto">Toca la carta 💖</div>
+    <button class="boton" onclick="abrirCarta()">Abrir</button>
+</div>
+
+<!-- PANTALLA 2 -->
+<div class="pantalla" id="carta">
+    <img src="carta-abierta.png" alt="Carta abierta">
+</div>
+
+<script>
+function abrirCarta() {
+    document.getElementById("inicio").classList.remove("activa");
+    document.getElementById("carta").classList.add("activa");
+}
+</script>
+
+</body>
+</html>
